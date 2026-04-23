@@ -1,0 +1,180 @@
+# =============================================================================
+# .gitignore - Mahita
+# Pipeline : DATA → PANDAS → GEN AI → FASTAPI → STREAMLIT
+# =============================================================================
+
+# ── Clés API et secrets ───────────────────────────────────────────────────────
+.env
+
+# ── Environnement virtuel Python ──────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+ENV/
+virtualenv/
+
+# ── Cache Python ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ── Distribution / packaging ──────────────────────────────────────────────────
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+
+# ── Tests et couverture ───────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.cover
+.hypothesis/
+nosetests.xml
+
+# ── Jupyter Notebooks ─────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Éditeurs et IDE ───────────────────────────────────────────────────────────
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim / Neovim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*#
+.#*
+
+# ── Système d'exploitation ────────────────────────────────────────────────────
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+Icon?
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+
+# ── Données brutes (fichiers sales à ne pas versionner) ───────────────────────
+# Fichiers Excel/CSV bruts uploadés par l'utilisateur
+data_cleaner/uploads/
+*.dirty.csv
+*.dirty.xlsx
+*_dirty.*
+*_DIRTY.*
+*_sale.*
+*_SALE.*
+*_brut.*
+*_BRUT.*
+
+# ── Données nettoyées (générées automatiquement par S1_nettoyage.py) ──────────
+# Décommentez si vous NE voulez PAS versionner les données nettoyées
+data_structure/
+data/
+
+# ── Rapports de nettoyage (générés automatiquement) ───────────────────────────
+exports/
+!exports/.gitkeep
+
+# ── Cache Markdown Reporting (généré par Gemini - optionnel à versionner) ─────
+# Décommentez pour NE PAS versionner les rapports Markdown
+# Avantage : dépôt plus léger
+# Inconvénient : chaque clone doit regénérer (1 appel Gemini par dataset)
+Reporting/
+# !Reporting/.gitkeep
+
+# ── Fichiers de log ───────────────────────────────────────────────────────────
+*.log
+*.out
+*.err
+logs/
+log/
+
+# ── Fichiers temporaires ──────────────────────────────────────────────────────
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+*.rej
+tmp/
+temp/
+
+# ── Fichiers volumineux / médias ──────────────────────────────────────────────
+*.zip
+*.tar.gz
+*.tar.bz2
+*.rar
+*.7z
+*.mp4
+*.mp3
+*.avi
+*.mov
+
+# ── Streamlit ─────────────────────────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── FastAPI / Uvicorn ─────────────────────────────────────────────────────────
+.uvicorn/
+
+# ── Variables d'environnement additionnelles ──────────────────────────────────
+*.local
+*.development
+*.production
+config.local.py
+
+# ── Fichiers de base de données locales ───────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Profiling et benchmarks ───────────────────────────────────────────────────
+*.prof
+*.lprof
+.benchmarks/
+
+# ── Documentation générée ─────────────────────────────────────────────────────
+docs/_build/
+site/
+
+# ── Autres fichiers à ignorer ───────────────────────────────────────────────
+*.txt
+tests/
